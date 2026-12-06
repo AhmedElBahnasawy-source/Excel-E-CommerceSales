@@ -33,12 +33,16 @@ not applied.
 
 • Slicers for Category, Location, Payment Method 
 
-• Charts for : Total Sales by category, Total Sales by Location, Monthly Sales Trend, Sales by Payment Methods 
-Formatting Requirements 
+• Charts for : Total Sales by category, Total Sales by Location, Monthly Sales Trend, Sales by Payment Methods Formatting Requirements 
 
 • Add a dashboard title.  
+
 • Use consistent colors and fonts.  
+
 • Format sales values as currency.  
+
 • Remove gridlines.  
+
 • Align all visuals neatly.  
+
 • Ensure all slicers control all PivotTables and charts. 
