@@ -1,4 +1,4 @@
-# Excel---E-Commerce-Sales
+# Excel-E-Commerce Sales
 Mini Project (E-Commerce) 
 # First: Clean the data by using PowerQuery 
 • We have Missing Values in (Item Column), (Price Per Unit), (Quantity), 
