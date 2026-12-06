@@ -5,7 +5,9 @@ Mini Project (E-Commerce)
 (Total Spent), (Discount Applied) 
 
 • Change the Format of Transaction Date 
+
 • Add New Column for Extracting the Months 
+
 • In CustomerID, Get the number ID of the Customer without its text 
 # Second: Make Report By using PivotTable 
 • Show the Total Amount Spent (Total Spent) for each Category. 
