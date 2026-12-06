@@ -3,6 +3,7 @@ Mini Project (E-Commerce)
 # First:Clean the data by using PowerQuery 
 • We have Missing Values in (Item Column), (Price Per Unit), (Quantity), 
 (Total Spent), (Discount Applied) 
+
 • Change the Format of Transaction Date 
 • Add New Column for Extracting the Months 
 • In CustomerID, Get the number ID of the Customer without its text 
