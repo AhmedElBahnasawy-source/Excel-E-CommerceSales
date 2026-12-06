@@ -1,4 +1,4 @@
-# Excel-E-Commerce Sales
+# Excel | E-Commerce Sales
 Mini Project (E-Commerce) 
 # First: Clean the data by using PowerQuery 
 • We have Missing Values in (Item Column), (Price Per Unit), (Quantity), 
@@ -6,7 +6,7 @@ Mini Project (E-Commerce)
 
 • Change the Format of Transaction Date 
 
-• Add New Column for Extracting the Months 
+• Add New Column for Extracting the Months
 
 • In CustomerID, Get the number ID of the Customer without its text 
 # Second: Make Report By using PivotTable 
